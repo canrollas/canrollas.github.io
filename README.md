@@ -1,21 +1,19 @@
-# RollasTech Personal Website
+# Can Rollas — Academic Website
 
-This is my personal website built with Next.js, showcasing my projects and professional experience as a Computer Engineer and Deep Learning Researcher.
+This is my academic/CV website built with Next.js, showcasing my education, research experience, publications, and projects as an M.Sc. researcher in Computer Vision.
 
 ## Features
 
-- Dark/Light mode toggle
 - Responsive design
-- Project showcase
-- Professional profile
+- Education, research & industry experience timeline
+- Publications & selected projects
 - Contact information
 
 ## Tech Stack
 
-- Next.js 14
+- Next.js 15
 - TailwindCSS
 - React
-- Geist Font
 
 ## Getting Started
 
