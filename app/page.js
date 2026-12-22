@@ -191,8 +191,9 @@ export default function Home() {
             <SectionTitle>Publications &amp; Preprints</SectionTitle>
             <ol className="mt-3 space-y-4 list-decimal list-outside pl-5 text-slate-700">
               <li>
-                <span className="font-medium">Intra-Wound Tissue Segmentation: A Systematic Comparative Study.</span>{' '}
-                <u>Rollas, C.</u>, Baştanlar, Y. <em>Accepted at the MEDFMB Workshop, ECCV</em>, 2026.
+                <span className="font-medium">A Deep Learning Benchmark for Wound Tissue Segmentation.</span>{' '}
+                <u>Rollas, C.</u>, Gullu, M.K., Alici, I.O., Colak, B., Bastanlar, Y. <em>Accepted at the MEDFMB Workshop, ECCV</em>, 2026.{' '}
+                <a href="https://arxiv.org/abs/2611.39948v1" target="_blank" rel="noreferrer" className="text-slate-500 hover:text-slate-900 underline underline-offset-2 text-xs">[arXiv]</a>
                 <div className="mt-1 text-xs text-slate-500">
                   Systematic benchmark of 37 configurations spanning 9 decoder architectures and 11 encoder backbones on a clinical dataset of 539 annotated wound images; shows Mix Transformer (MiT) encoders consistently outperform CNN families.
                 </div>
